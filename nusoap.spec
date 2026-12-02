@@ -4,7 +4,7 @@
 Summary:	SOAP Toolkit for PHP
 Name:		nusoap
 Version:	0.9.5
-Release:	4
+Release:	5
 License:	LGPLv2.1+
 Group:		Development/PHP
 Url:		https://sourceforge.net/projects/nusoap/
